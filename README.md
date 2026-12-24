@@ -12,7 +12,7 @@ Track income, expenses, savings, loans, bike services and money shared with frie
 ## 📑 Contents
 
 - [Features](#-features)
-- [Tech Stack](#-tech-stack)
+- [Tech Stack](#-tech-stack) 
 - [Getting Started](#-getting-started) 
 - [How It Connects](#-how-it-connects)
 - [Project Structure](#-project-structure)
